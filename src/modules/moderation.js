@@ -1,8 +1,8 @@
 const { PermissionFlagsBits, AuditLogEvent } = require('discord.js');
-const db = require('../../database/db');
-const { success, error, embed } = require('../../utils/embed');
-const { HIERARCHY_SAFE, BOT_ABOVE } = require('../../utils/permissions');
-const { parseDuration, formatDuration } = require('../../utils/duration');
+const db = require('../database/db');
+const { success, error, embed } = require('../utils/embed');
+const { HIERARCHY_SAFE, BOT_ABOVE } = require('../utils/permissions');
+const { parseDuration, formatDuration } = require('../utils/duration');
 
 // ── Shared helpers ────────────────────────────────────────────────────────────
 
